@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Top lens cap -->
+    <path
+        android:fillColor="#FFF2F5F8"
+        android:pathData="M20,10 C20,7.5 22,6 24.5,6 L39.5,6 C42,6 44,7.5 44,10 L44,12.5 L20,12.5 Z" />
+    <!-- Neck and body -->
+    <path
+        android:fillColor="#FFF2F5F8"
+        android:pathData="M20,14.5 L44,14.5 L44,19.5 C44,21.5 39,25.5 39,29 L39,51 C39,54.866 35.866,58 32,58 C28.134,58 25,54.866 25,51 L25,29 C25,25.5 20,21.5 20,19.5 Z" />
+    <!-- Switch slot -->
+    <path
+        android:fillColor="#FF525A61"
+        android:pathData="M32,30 C33.657,30 35,31.343 35,33 L35,39 C35,40.657 33.657,42 32,42 C30.343,42 29,40.657 29,39 L29,33 C29,31.343 30.343,30 32,30 Z" />
+</vector>

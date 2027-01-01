@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="infinix_flash_recorder"
+        android:enabled="true"
+        android:icon="@drawable/ic_notif_flashlight"
+        android:shortcutShortLabel="@string/tile_flash_rec_label"
+        android:shortcutLongLabel="@string/flashlight_recorder_widget_label">
+        <intent
+            android:action="com.example.shortcut.ACTION_FLASH_RECORDER"
+            android:targetPackage="com.aistudio.antiflashlight.kxvrmq"
+            android:targetClass="com.example.shortcut.ShortcutActionActivity" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="infinix_recorder_only"
+        android:enabled="true"
+        android:icon="@drawable/ic_notif_videocam"
+        android:shortcutShortLabel="@string/tile_only_rec_label"
+        android:shortcutLongLabel="@string/quick_record_widget_label">
+        <intent
+            android:action="com.example.shortcut.ACTION_RECORDER_ONLY"
+            android:targetPackage="com.aistudio.antiflashlight.kxvrmq"
+            android:targetClass="com.example.shortcut.ShortcutActionActivity" />
+    </shortcut>
+
+</shortcuts>
